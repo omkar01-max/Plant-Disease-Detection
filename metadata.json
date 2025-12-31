@@ -1,0 +1,7 @@
+{
+  "name": "Copy of FloraDoc - Plant Disease Diagnostic AI",
+  "description": "An advanced plant health diagnostic tool that uses Gemini's vision intelligence to identify plant species and detect diseases from leaf images.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
